@@ -1,0 +1,25 @@
+name: Task
+description: One result that can be tested
+type: Task
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Outcome
+      description: What will be true when this is done, and what is left out?
+    validations:
+      required: true
+  - type: textarea
+    id: criteria
+    attributes:
+      label: Criteria
+      value: |
+        - [ ] **Pass** —
+        - [ ] **Challenge** —
+        - [ ] **Evidence and recovery** —
+    validations:
+      required: true
+  - type: input
+    id: estimate
+    attributes:
+      label: Estimate in hours

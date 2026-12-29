@@ -1,0 +1,25 @@
+site_name: Platform Forge
+site_description: Building a Kubernetes platform around a real shop, one proven step at a time.
+site_url: https://codermannn.github.io/platform-forge/
+repo_url: https://github.com/codermannn/platform-forge
+docs_dir: docs
+theme:
+  name: material
+  features: [navigation.sections, content.code.copy]
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.superfences
+nav:
+  - Home: index.md
+  - How-to:
+      - Work a ticket: how-to/work-a-ticket.md
+  - Reference:
+      - The lab machine: reference/lab.md
+  - Explanation:
+      - The plan: explanation/plan.md
+  - Decisions:
+      - decisions/index.md
+      - 0001 Public monorepo and a local cluster: decisions/0001-public-monorepo-local-cluster.md

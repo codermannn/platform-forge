@@ -1,0 +1,23 @@
+# Secrets and cluster access
+.env
+*.key
+*.pem
+*kubeconfig*
+*.tfstate*
+
+# Generated
+/site/
+/.cache/
+__pycache__/
+
+# Private working notes. Keel can record chat messages here, so none of it is published.
+/design-log/
+/reports/
+/sprint*.txt
+/.plan/
+.locks/
+.claude-designlog-hooks.log
+.claude/settings.local.json
+design-log/.conflicts/
+design-log/.code-backlog.md
+design-log/.precompact-snapshot.md

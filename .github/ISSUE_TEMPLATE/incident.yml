@@ -1,0 +1,20 @@
+name: Incident
+description: Something that worked has broken
+type: Bug
+body:
+  - type: textarea
+    id: symptom
+    attributes:
+      label: What happened
+      description: The symptom, when it started, and the exact error with private details removed.
+    validations:
+      required: true
+  - type: textarea
+    id: diagnosis
+    attributes:
+      label: Diagnosis
+      description: What you suspected, and the check that settled it.
+  - type: textarea
+    id: fix
+    attributes:
+      label: Fix and prevention
