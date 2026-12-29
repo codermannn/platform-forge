@@ -1,6 +1,6 @@
 # Working on Platform Forge
 
-We are building a Kubernetes platform around Google's Online Boutique, on one local machine, to learn how a platform works. The owner is learning Kubernetes, so understanding counts as much as working code.
+We are building a Kubernetes platform around Google's Online Boutique, on one local machine, to learn how to plan, deliver, document and run an enterprise-grade platform. The owner is learning Kubernetes, so understanding counts as much as working code.
 
 ## Where things live
 
@@ -9,6 +9,7 @@ We are building a Kubernetes platform around Google's Online Boutique, on one lo
 | Tasks, order and status | GitHub issues and the Project board. This is the only task list. |
 | Ticket text not yet on GitHub | `planning/backlog/` |
 | Decisions and their reasons | `docs/decisions/` |
+| Where a docs page belongs | `docs/delivery/documentation.md` |
 | Private session notes (Keel) | `design-log/`, never committed |
 
 Keel holds the current objective and lessons. Its objective names the GitHub issue in progress. Do not copy tasks into its TODO files.

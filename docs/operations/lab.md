@@ -1,6 +1,8 @@
 # The lab machine
 
-Measured on 29 December 2026. Ticket A02 repeats this inside the lab.
+These figures describe the **host**, measured on 29 December 2026.
+
+The host also has [Multipass](https://documentation.ubuntu.com/multipass/) 1.17.2, which runs Ubuntu virtual machines. The cluster will run in its own VM, named `forge`, so it can be deleted and rebuilt without touching other work. That VM does not exist yet. Ticket A02 creates it and repeats these measurements inside it.
 
 | Item | Value |
 |---|---|
