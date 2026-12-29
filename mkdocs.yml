@@ -11,15 +11,20 @@ markdown_extensions:
   - tables
   - toc:
       permalink: true
-  - pymdownx.superfences
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
 nav:
   - Home: index.md
-  - How-to:
-      - Work a ticket: how-to/work-a-ticket.md
-  - Reference:
-      - The lab machine: reference/lab.md
-  - Explanation:
-      - The plan: explanation/plan.md
-  - Decisions:
-      - decisions/index.md
+  - Delivery:
+      - The plan: delivery/plan.md
+      - Work a ticket: delivery/work-a-ticket.md
+      - How the docs are organised: delivery/documentation.md
+  - Architecture:
+      - Decisions: decisions/index.md
       - 0001 Public monorepo and a local cluster: decisions/0001-public-monorepo-local-cluster.md
+  - Operations:
+      - The lab machine: operations/lab.md
