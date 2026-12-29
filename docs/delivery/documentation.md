@@ -18,7 +18,7 @@ A section appears in the menu when it has its first real page. We do not publish
 
 | Section | Main reader | Here now | Planned, with the ticket or phase that proves it |
 |---|---|---|---|
-| Delivery | Anyone doing the work | Plan, ticket guide | Release evidence (I07) |
+| Delivery | Anyone doing the work | Plan, ticket guide, GitHub basics | Release evidence (I07) |
 | Architecture | Anyone changing the design | Decisions | Request path (A01), shop map (C01), GitOps trust boundary (D04) |
 | Platform guides | A team using the platform | Nothing yet | Read-only diagnostics (F08), onboarding (I02) |
 | Operations | Whoever fixes it at 3 a.m. | The lab machine | Rebuild (B07), alert runbooks (H03, H06), first incident review (H07), backup and restore (I04) |

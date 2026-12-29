@@ -22,6 +22,7 @@ nav:
   - Delivery:
       - The plan: delivery/plan.md
       - Work a ticket: delivery/work-a-ticket.md
+      - GitHub Projects and Pages: delivery/github-projects-and-pages.md
       - How the docs are organised: delivery/documentation.md
   - Architecture:
       - Decisions: decisions/index.md

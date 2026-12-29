@@ -10,6 +10,7 @@ The aim is to learn how to plan, deliver, document and run a platform to the sta
 |---|---|
 | Understand the project | [The plan](delivery/plan.md) |
 | Take a ticket from start to finish | [Work a ticket](delivery/work-a-ticket.md) |
+| Learn how the board and this website work | [GitHub Projects and Pages](delivery/github-projects-and-pages.md) |
 | Find or add a page | [How the docs are organised](delivery/documentation.md) |
 | Know why something was chosen | [Decisions](decisions/index.md) |
 | Check the machine and its ports | [The lab machine](operations/lab.md) |
